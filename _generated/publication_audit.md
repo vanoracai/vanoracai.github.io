@@ -2,8 +2,8 @@
 
 Generated offline from citations.bib. Do not edit this report.
 
-- total: 96
-- visible: 85
+- total: 97
+- visible: 86
 - abstracts: 96
 - summaries: 96
 - local_pdfs: 81
@@ -29,6 +29,7 @@ Status inferred from existing venue metadata is not independent acceptance verif
 | tong2026audio | local_pdf |
 | xiong2025thinking | local_pdf |
 | sun2025audiomotionbench | local_pdf |
+| fu2026language | abstract, summary, local_pdf |
 
 ## Possible duplicates (retained for review)
 

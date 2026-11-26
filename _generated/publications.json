@@ -2750,5 +2750,27 @@
       "code": ""
     },
     "local_pdf": false
+  },
+  {
+    "status_source": "https://doi.org/10.1108/ftcgv-10-2025-0121",
+    "status": "published",
+    "paper_url": "https://www.emerald.com/ftcgv/article/18/4/337/1410783/From-language-to-world-states-a-survey-of-world",
+    "doi": "10.1108/ftcgv-10-2025-0121",
+    "pages": "337--457",
+    "number": "4",
+    "volume": "18",
+    "year": "2026",
+    "journal": "Foundations and Trends in Computer Graphics and Vision",
+    "title": "From language to world states: a survey of world models in multimodal reasoning",
+    "author": "Fu, Honghao and Chen, Jiacheng and Mei, Lingrui and Lin, Manxi and Shi, Teng and Kong, Xiangheng and Zheng, Junjun and Zhang, Dailing and Wang, Yiwei and Xu, Miao and Liu, Mengyuan and Yuan, Junsong and Yang, Ming and Cai, Yujun",
+    "ENTRYTYPE": "article",
+    "ID": "fu2026language",
+    "displayed": true,
+    "links": {
+      "pdf": "",
+      "paper": "https://www.emerald.com/ftcgv/article/18/4/337/1410783/From-language-to-world-states-a-survey-of-world",
+      "code": ""
+    },
+    "local_pdf": false
   }
 ]
