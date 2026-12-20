@@ -4,12 +4,12 @@ param(
 
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 $server = Join-Path $root "preview_server.py"
-$url = "http://127.0.0.1:8000/?file=lecture_1.md"
+$url = "http://127.0.0.1:8000/lecture-1-opening.html"
 
 function Test-PreviewServer {
   try {
-    $response = Invoke-WebRequest -UseBasicParsing -Uri "http://127.0.0.1:8000/lecture_1.md" -TimeoutSec 2
-    return $response.StatusCode -eq 200
+    $response = Invoke-WebRequest -UseBasicParsing -Uri $url -TimeoutSec 2
+    return $response.StatusCode -eq 200 -and $response.Content -match 'id="s1"'
   }
   catch {
     return $false
@@ -27,7 +27,7 @@ if (-not (Test-PreviewServer)) {
   }
 
   Start-Process -FilePath $python.Source `
-    -ArgumentList @($server) `
+    -ArgumentList @("preview_server.py") `
     -WorkingDirectory $root `
     -WindowStyle Hidden
 

@@ -43,6 +43,8 @@ exclude:
   - LICENSE
   - CNAME
   - CoursePR2026/Python
+  - CoursePR2026/Preview.cmd
+  - CoursePR2026/Preview-Lecture1.bat
   - CoursePR2026/lecture_4_with_figures(1).zip
   - CoursePR2026/lecture_5_package.zip
   - CoursePR2026/lecture_6_package.zip
