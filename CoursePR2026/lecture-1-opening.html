@@ -240,7 +240,7 @@ li{margin:.32em 0}
 </tbody></table>
 <h2>Would ten groups match the ten digits?</h2>
 <p>Not necessarily. Without labels, the model might group images by stroke thickness or writing style instead. We would have to look inside each group before we could name it.</p>
-<p>In this course we focus on supervised learning, and on unsupervised methods such as clustering, density estimation and visualisation. Reinforcement learning uses a different kind of feedback, and the textbook does not cover it.</p>
+<p>In this course we focus on supervised learning, and on unsupervised methods such as clustering, density estimation and visualisation.</p>
 </section>
 <section id="s9">
 <h1>1.4 &nbsp; Classification versus Regression</h1>
@@ -250,9 +250,7 @@ li{margin:.32em 0}
 <tr><td>Target <i>t</i></td><td>One of ten labels, 0 to 9.</td><td>A measured amount, such as 2.7 hours.</td></tr>
 <tr><td>Prediction</td><td>The model gives a probability for each class, then picks a label.</td><td>The model gives a number <i>y</i>(<i>x</i>) that should be close to the true value <i>t</i>.</td></tr>
 </tbody></table>
-<h2>Is every numerical answer a regression?</h2>
-<p>No. Suppose a classifier cannot decide between 3 and 8. The average of 3 and 8 is 5.5, but 5.5 is not a digit. A delivery time of 5.5 hours, on the other hand, makes perfect sense. What matters is what the target means, not whether it is written as a number.</p>
-<p class="take">Next we look at a simple regression problem with one input and one output. Because the model is just a curve, we can draw every prediction and see where it goes wrong.</p>
+
 </section>
 <section id="s10">
 <h1>§2 &nbsp; Polynomial Curve Fitting</h1>
